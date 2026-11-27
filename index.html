@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QueueSim - Queue Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>QueueSim</h1>
+        <p>Interactive Queue Simulator using FIFO</p>
+    </header>
+
+    <main>
+
+        <section class="mode">
+            <button onclick="setMode('ticket')">
+                Ticket Counter
+            </button>
+
+            <button onclick="setMode('printer')">
+                Printer Queue
+            </button>
+        </section>
+
+        <section class="container">
+
+            <div class="controls">
+
+                <h2>Queue Controls</h2>
+
+                <input
+                    type="text"
+                    id="itemName"
+                    placeholder="Enter customer name"
+                >
+
+                <button onclick="addItem()">
+                    Enqueue
+                </button>
+
+                <button onclick="removeItem()">
+                    Dequeue
+                </button>
+
+                <button onclick="peekItem()">
+                    Peek
+                </button>
+
+                <button onclick="clearQueue()">
+                    Clear Queue
+                </button>
+
+                <p id="message">Welcome to QueueSim!</p>
+
+            </div>
+
+            <div class="display">
+
+                <h2>Current Queue</h2>
+
+                <div id="queueDisplay">
+                    Queue is empty
+                </div>
+
+                <div class="statistics">
+                    <p>Front: <span id="front">-</span></p>
+                    <p>Rear: <span id="rear">-</span></p>
+                    <p>Queue Size: <span id="size">0</span></p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>QueueSim | Data Structures and Algorithms Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
